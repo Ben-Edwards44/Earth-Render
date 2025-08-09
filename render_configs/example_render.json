@@ -1,0 +1,17 @@
+{
+    "ray_steps" : 100,
+    "samples_per_pixel" : 25,
+    "ray_offset_range" : 0.001,
+    "show_colour" : true,
+    "filename" : "renders/example_render.txt",
+    "light_dir" : [0.5, 0, 0.4],
+    "earth" : {
+        "pos" : [0, 0, 4.5],
+        "radius" : 1,
+        "height_scale" : 0.12
+    },
+    "screen" : {
+        "width" : 500,
+        "height" : 500
+    }
+}
